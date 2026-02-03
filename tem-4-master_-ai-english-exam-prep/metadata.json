@@ -1,0 +1,9 @@
+
+{
+  "name": "TEM-4 Master: AI English Exam Prep",
+  "description": "A comprehensive TEM-4 exam preparation tool designed for English majors in China. Features AI-generated practice questions, a persistent mistake bank, and a knowledge hub for grammar, vocabulary, and writing techniques.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
